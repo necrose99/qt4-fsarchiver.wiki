@@ -1,3 +1,6 @@
+Brought to you by: <a
+href="http://sourceforge.net/users/dieterbaum" itemprop="url"><span
+itemprop="name">dieterbaum</span></a>
 <p>qt4-fsarchiver is a GUI for the program fsarchiver to
 save/restore partitions and folders. The programm is for systems
 based Debian. Look: <a
